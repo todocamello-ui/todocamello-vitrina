@@ -1,6 +1,6 @@
-# TodoCamello
+# TodoCamello-prueba
 
-Servicios y trabajo en Cali, Colombia. Página pública de TodoCamello, todavía en preparación: https://todocamello-ui.github.io/todocamello-vitrina/
+Servicios y trabajo en Cali, Colombia. Página pública de TodoCamello-prueba, la versión de prueba: https://todocamello-ui.github.io/todocamello-vitrina/
 
 Los archivos están comprimidos y ofuscados, y solo muestran información: los permisos los pone el servidor.
 
